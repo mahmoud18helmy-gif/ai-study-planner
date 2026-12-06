@@ -1,0 +1,2 @@
+/* Optional local theme reference; the app embeds this compact theme for portability. */
+:root { color-scheme: dark; --navy: #101a2c; --blue: #4f8cff; --mint: #36c9a5; }
